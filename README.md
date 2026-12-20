@@ -1,18 +1,19 @@
-# 中国电商数据 API 示例：淘宝、京东、1688（China E-commerce API）
+# 中国电商数据 API 示例：淘宝、京东、1688、拼多多（China E-commerce API）
 
 [中文](#中文) · [English](#english)
 
 ## 中文
 
-3 个平台的公开数据，用 Python 或 curl 读。每个平台一个目录，能单独运行。只需一把 EveryInfra API Key，不用平台账号和 Cookie。
+4 个平台的公开数据，用 Python 或 curl 读。每个平台一个目录，能单独运行。只需一把 EveryInfra API Key，不用平台账号和 Cookie。
 
 | 平台 | 示例里有什么 | 每千次 | 全部接口 |
 |---|---|---|---|
 | [淘宝和天猫](taobao/) | 按关键词搜淘宝和天猫商品，读商品详情、买家评价和「问大家」 | $4.50 到 $13.50 | [5](https://everyinfra.com/taobao-api?utm_source=github&utm_medium=example_repo&utm_campaign=china-ecommerce-api&utm_content=taobao_zh_table) |
 | [京东](jd/) | 按关键词搜商品，读商品详情、当前价格和买家评价 | $2.44 到 $8.00 | [10](https://everyinfra.com/jd-api?utm_source=github&utm_medium=example_repo&utm_campaign=china-ecommerce-api&utm_content=jd_zh_table) |
 | [1688](alibaba1688/) | 按关键词搜批发商品，读商品详情、阶梯价和买家评价 | $2.44 到 $5.56 | [4](https://everyinfra.com/alibaba1688-api?utm_source=github&utm_medium=example_repo&utm_campaign=china-ecommerce-api&utm_content=alibaba1688_zh_table) |
+| [拼多多 (Pinduoduo)](pinduoduo/) | 按关键词搜商品、读详情/评价、百亿补贴资格校验、店铺信息与实时热搜（全部实时同步 sync） | $3.00 到 $30.00 | [15](https://everyinfra.com/en/pinduoduo-api?ref=d1-pdd-wf-b1) |
 
-「全部接口」一列是这个平台在线上一共有多少个接口，这 3 个平台合计 19 个。
+「全部接口」一列是这个平台在线上一共有多少个接口，这 4 个平台合计 34 个。
 
 ### 快速开始
 
@@ -61,15 +62,16 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 
 ## English
 
-Read public data from 3 platforms with Python or curl. Each platform has its own folder that runs on its own. You need one EveryInfra API key and no platform account or cookie.
+Read public data from 4 platforms with Python or curl. Each platform has its own folder that runs on its own. You need one EveryInfra API key and no platform account or cookie.
 
 | Platform | What the example reads | Per 1,000 calls | All endpoints |
 |---|---|---|---|
 | [Taobao](taobao/) | Search Taobao and Tmall products by keyword and read product details, buyer reviews, and buyer questions | $4.50 to $13.50 | [5](https://everyinfra.com/en/taobao-api?utm_source=github&utm_medium=example_repo&utm_campaign=china-ecommerce-api&utm_content=taobao_en_table) |
 | [JD.com](jd/) | Search products by keyword and read product details, the current price, and buyer reviews | $2.44 to $8.00 | [10](https://everyinfra.com/en/jd-api?utm_source=github&utm_medium=example_repo&utm_campaign=china-ecommerce-api&utm_content=jd_en_table) |
 | [1688](alibaba1688/) | Search wholesale products by keyword and read a product's details, tiered prices, and buyer reviews | $2.44 to $5.56 | [4](https://everyinfra.com/en/alibaba1688-api?utm_source=github&utm_medium=example_repo&utm_campaign=china-ecommerce-api&utm_content=alibaba1688_en_table) |
+| [Pinduoduo](pinduoduo/) | Search Pinduoduo products, read SKU details & buyer reviews, check 10B Subsidy eligibility, shop info & trending searches (15 sync endpoints) | $3.00 to $30.00 | [15](https://everyinfra.com/en/pinduoduo-api?ref=d1-pdd-wf-b1) |
 
-The last column is the number of live endpoints for that platform, 19 in total.
+The last column is the number of live endpoints for that platform, 34 in total.
 
 ### Quick start
 
@@ -125,7 +127,7 @@ One data API test like the ones above, every day on Telegram: [t.me/everyinfra](
 <!-- company-info -->
 ## Company
 
-EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com)
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com/en/pinduoduo-api?ref=d1-pdd-wf-b1)
 <!-- /company-info -->
 
 ## License
