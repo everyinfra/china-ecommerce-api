@@ -12,7 +12,7 @@ pip install -r requirements.txt
 export EVERYINFRA_API_KEY=<你的 API Key>
 
 python main.py search 蓝牙耳机 --out items.csv
-python main.py detail 684521903412 --out item.json
+python main.py shop-products 902184 --out shop_items.json
 python main.py reviews 684521903412 --out reviews.csv
 python main.py subsidy 684521903412 684521903413
 python main.py shop 123456 --out shop.json
@@ -24,7 +24,7 @@ python main.py trending --limit 20 --out trending.csv
 | 接口 (`action`) | 用途 | 必填参数 | 价格 (USD / 1K) |
 |---|---|---|---|
 | `search` | 关键词搜索商品 | `keyword` | `$5.56` |
-| `product_detail` | 商品详情、拼团价与销量 | `product_id` | `$5.56` |
+| `shop_products` | 店铺在售商品列表与价格 | `shop_id` | `$5.56` |
 | `reviews` | 商品买家评价 | `product_id` | `$16.67` |
 | `subsidy_check` | 批量百亿补贴资格校验 | `product_ids` | `$6.00` |
 | `shop_info` | 店铺评分与基础信息 | `shop_id` | `$6.00` |
